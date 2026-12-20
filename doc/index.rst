@@ -1,9 +1,9 @@
-:github_url: https://github.com/ros-controls/realtime_tools/blob/{REPOS_FILE_BRANCH}/realtime_tools/doc/userdoc.rst
-
-##############
-realtime_tools
-##############
+###############################################
+Welcome to the documentation for realtime_tools
+###############################################
 
 Contains a set of tools that can be used from a hard realtime thread, without breaking the realtime behavior.
 
-.. include:: ../realtime_tools/doc/userdoc.rst
+For more information of the ros2_control framework see `control.ros.org <https://control.ros.org/>`__.
+
+.. include:: userdoc.rst
